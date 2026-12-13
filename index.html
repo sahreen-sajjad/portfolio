@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,34 +7,63 @@
   <meta name="description" content="Sahreen Sajjad — Data Scientist building practical machine learning and data products.">
   <meta name="theme-color" content="#f5f4ef">
   <title>Sahreen Sajjad — Data Scientist</title>
+
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-    :root{--paper:#f5f4ef;--ink:#171916;--muted:#777a70;--line:#d9d9d0;--acid:#d7f36a;--white:#fff;--mono:'DM Mono',monospace;--sans:'DM Sans',sans-serif;--display:'Space Grotesk',sans-serif;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 56px));margin:auto}
+
+    :root {
+      --paper:#f5f4ef;
+      --ink:#171916;
+      --muted:#777a70;
+      --line:#d9d9d0;
+      --acid:#d7f36a;
+      --white:#fff;
+      --mono:'DM Mono',monospace;
+      --sans:'DM Sans',sans-serif;
+      --display:'Space Grotesk',sans-serif;
+      --max:1160px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 56px));margin:auto}
+
     .topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
-    .brand{font:600 15px var(--display);letter-spacing:-.04em}.brand span{display:inline-block;background:var(--acid);padding:5px 7px;margin-right:7px}
-    nav{display:flex;gap:30px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.04em}nav a:hover,.text-link:hover{opacity:.55}
+    .brand{font:600 15px var(--display);letter-spacing:-.04em}
+    .brand span{display:inline-block;background:var(--acid);padding:5px 7px;margin-right:7px}
+    nav{display:flex;gap:30px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.04em}
+    nav a:hover,.text-link:hover{opacity:.55}
     .menu{display:none;background:none;border:0;font-size:24px}
+
     .hero{padding:100px 0 86px;display:grid;grid-template-columns:1fr;gap:50px;align-items:end;position:relative;isolation:isolate;overflow:hidden}
     .network-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.9}
     .eyebrow,.kicker{font:11px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
     .eyebrow:before{content:"";display:inline-block;width:22px;height:1px;background:var(--ink);vertical-align:middle;margin:0 10px 3px 0}
+
     h1{font:600 clamp(58px,9vw,116px)/.91 var(--display);letter-spacing:-.085em;margin:28px 0 30px;max-width:850px}
     h1 .outline{-webkit-text-stroke:1.5px var(--ink);color:transparent}
     .hero-copy{font-size:17px;line-height:1.65;max-width:590px;color:#4f534a}
     .hero-copy strong{color:var(--ink);font-weight:600}
-    .hero-side{border-left:1px solid var(--line);padding:0 0 4px 22px;font:11px/1.9 var(--mono);color:var(--muted)}
-    .hero-side b{display:block;color:var(--ink);font-weight:500;margin-bottom:8px}
+
     .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
     .btn{display:inline-flex;align-items:center;gap:18px;padding:14px 17px;border:1px solid var(--ink);font:11px var(--mono);text-transform:uppercase;letter-spacing:.04em;transition:.2s}
-    .btn.primary{background:var(--ink);color:var(--paper)}.btn:hover{transform:translateY(-3px)}.btn.primary:hover{background:var(--acid);color:var(--ink)}
+    .btn.primary{background:var(--ink);color:var(--paper)}
+    .btn:hover{transform:translateY(-3px)}
+    .btn.primary:hover{background:var(--acid);color:var(--ink)}
+
     .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:15px 0;overflow:hidden;white-space:nowrap;font:10px var(--mono);text-transform:uppercase;letter-spacing:.13em;color:var(--muted)}
-    .ticker span{margin-right:42px}.ticker i{font-style:normal;color:var(--ink);margin-right:42px}
+    .ticker span{margin-right:42px}
+    .ticker i{font-style:normal;color:var(--ink);margin-right:42px}
+
     section{padding:100px 0;border-bottom:1px solid var(--line)}
     .section-head{display:grid;grid-template-columns:180px 1fr;gap:35px;margin-bottom:48px}
-    .section-head .kicker{padding-top:9px}.section-head h2{font:600 clamp(34px,5vw,58px)/1.02 var(--display);letter-spacing:-.065em;margin:0;max-width:750px}
+    .section-head .kicker{padding-top:9px}
+    .section-head h2{font:600 clamp(34px,5vw,58px)/1.02 var(--display);letter-spacing:-.065em;margin:0;max-width:750px}
     .section-head p{grid-column:2;margin:17px 0 0;color:var(--muted);line-height:1.7;max-width:590px;font-size:14px}
+
     .services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
     .service{padding:24px 25px 24px 0;border-bottom:1px solid var(--line);min-height:160px}
     .service:not(:nth-child(3n)){border-right:1px solid var(--line);padding-right:25px}
@@ -41,30 +71,65 @@
     .num{font:10px var(--mono);color:var(--muted)}
     .service h3{font:500 19px var(--display);letter-spacing:-.035em;margin:28px 0 9px}
     .service p{font-size:13px;line-height:1.65;color:var(--muted);margin:0;max-width:300px}
+
     .project-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px 215px}
     .filter{border:1px solid var(--line);background:transparent;padding:8px 12px;font:10px var(--mono);text-transform:uppercase;cursor:pointer}
     .filter.active,.filter:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
     .projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}
     .project{background:#ebeae3;border:1px solid var(--line);min-height:310px;display:flex;flex-direction:column;justify-content:space-between;padding:26px;transition:.25s}
     .project:hover{transform:translateY(-4px);background:#e6e8d9}
     .project-top{display:flex;justify-content:space-between;align-items:center;font:10px var(--mono);color:var(--muted);text-transform:uppercase}
     .project-mark{height:95px;display:flex;align-items:center;justify-content:center;margin:10px 0}
-    .bars{display:flex;align-items:end;gap:8px;height:78px}.bars i{display:block;width:18px;background:var(--ink);border-radius:2px 2px 0 0}.bars i:nth-child(1){height:25%}.bars i:nth-child(2){height:43%}.bars i:nth-child(3){height:34%}.bars i:nth-child(4){height:75%}.bars i:nth-child(5){height:58%}.bars i:nth-child(6){height:94%;background:#9db83d}.bars i:nth-child(7){height:68%}
-    .network{width:160px;height:80px;position:relative;background:radial-gradient(circle at 15% 55%,var(--ink) 0 4px,transparent 5px),radial-gradient(circle at 38% 20%,var(--ink) 0 4px,transparent 5px),radial-gradient(circle at 55% 70%,var(--ink) 0 4px,transparent 5px),radial-gradient(circle at 80% 30%,var(--ink) 0 4px,transparent 5px),radial-gradient(circle at 95% 75%,#9db83d 0 5px,transparent 6px)}
-    .network:before,.network:after{content:"";position:absolute;height:1px;background:#a6a89e;transform-origin:left}.network:before{width:130px;left:22px;top:27px;transform:rotate(18deg)}.network:after{width:120px;left:25px;top:55px;transform:rotate(-18deg)}
-    .pulse{width:155px;height:72px;border-bottom:1px solid #aaa;position:relative;background:linear-gradient(180deg,transparent 50%,#d7f36a66 50%,transparent 51%)}.pulse svg{width:100%;height:100%}
+
+    .bars{display:flex;align-items:end;gap:8px;height:78px}
+    .bars i{display:block;width:18px;background:var(--ink);border-radius:2px 2px 0 0}
+    .bars i:nth-child(1){height:25%}
+    .bars i:nth-child(2){height:43%}
+    .bars i:nth-child(3){height:34%}
+    .bars i:nth-child(4){height:75%}
+    .bars i:nth-child(5){height:58%}
+    .bars i:nth-child(6){height:94%;background:#9db83d}
+    .bars i:nth-child(7){height:68%}
+
+    .network{
+      width:160px;
+      height:80px;
+      position:relative;
+      background:
+        radial-gradient(circle at 15% 55%,var(--ink) 0 4px,transparent 5px),
+        radial-gradient(circle at 38% 20%,var(--ink) 0 4px,transparent 5px),
+        radial-gradient(circle at 55% 70%,var(--ink) 0 4px,transparent 5px),
+        radial-gradient(circle at 80% 30%,var(--ink) 0 4px,transparent 5px),
+        radial-gradient(circle at 95% 75%,#9db83d 0 5px,transparent 6px);
+    }
+
+    .network:before,.network:after{content:"";position:absolute;height:1px;background:#a6a89e;transform-origin:left}
+    .network:before{width:130px;left:22px;top:27px;transform:rotate(18deg)}
+    .network:after{width:120px;left:25px;top:55px;transform:rotate(-18deg)}
+
+    .pulse{width:155px;height:72px;border-bottom:1px solid #aaa;position:relative;background:linear-gradient(180deg,transparent 50%,#d7f36a66 50%,transparent 51%)}
+    .pulse svg{width:100%;height:100%}
+
     .project h3{font:600 25px var(--display);letter-spacing:-.05em;margin:8px 0}
     .project p{font-size:13px;line-height:1.6;color:#65685f;max-width:490px;margin:0 0 16px}
-    .tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font:9px var(--mono);padding:6px 8px;border:1px solid #c9c9bf;text-transform:uppercase}
-    .featured-project{border-top:3px solid #9db83d}.project[hidden]{display:none}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}
+    .tags span{font:9px var(--mono);padding:6px 8px;border:1px solid #c9c9bf;text-transform:uppercase}
+    .featured-project{border-top:3px solid #9db83d}
+    .project[hidden]{display:none}
+
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
     .about-text{font:400 clamp(21px,2.6vw,31px)/1.35 var(--display);letter-spacing:-.04em;max-width:570px}
     .about-text em{font-style:normal;background:var(--acid);padding:0 4px}
     .about-detail{font-size:14px;line-height:1.8;color:var(--muted);max-width:470px}
     .facts{display:grid;grid-template-columns:1fr 1fr;margin-top:28px;border-top:1px solid var(--line)}
-    .fact{padding:16px 0;border-bottom:1px solid var(--line)}.fact small{display:block;font:9px var(--mono);text-transform:uppercase;color:var(--muted);margin-bottom:7px}.fact b{font:500 14px var(--display)}
+    .fact{padding:16px 0;border-bottom:1px solid var(--line)}
+    .fact small{display:block;font:9px var(--mono);text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+    .fact b{font:500 14px var(--display)}
+
     .paper-link{display:inline-block;margin-top:12px;font:11px var(--mono);color:var(--ink);text-decoration:underline;text-underline-offset:4px}
-    .skills{display:flex;flex-wrap:wrap;gap:9px}.skills span{padding:11px 14px;border:1px solid var(--line);font:11px var(--mono)}
+    .skills{display:flex;flex-wrap:wrap;gap:9px}
+    .skills span{padding:11px 14px;border:1px solid var(--line);font:11px var(--mono)}
 
     .outside-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
     .outside-card{border:1px solid var(--line);padding:26px;background:#ebeae3;min-height:245px;display:flex;flex-direction:column;align-items:flex-start}
@@ -72,277 +137,1345 @@
     .outside-card h3{font:600 23px var(--display);letter-spacing:-.045em;margin:0 0 10px}
     .outside-card p{font-size:13px;line-height:1.7;color:#65685f;margin:0 0 16px}
     .outside-card .paper-link{margin-top:auto}
-    @media(max-width:760px){.outside-grid{grid-template-columns:1fr}.outside-card{min-height:unset}}
+
     .contact{background:var(--ink);color:var(--paper);padding:85px 0}
-    .contact .kicker{color:#a8aa9f}.contact h2{font:600 clamp(48px,8vw,94px)/.95 var(--display);letter-spacing:-.08em;margin:24px 0 30px;max-width:800px}
-    .contact .btn{border-color:var(--paper)}.contact .btn.primary{background:var(--acid);border-color:var(--acid);color:var(--ink)}
+    .contact .kicker{color:#a8aa9f}
+    .contact h2{font:600 clamp(48px,8vw,94px)/.95 var(--display);letter-spacing:-.08em;margin:24px 0 30px;max-width:800px}
+    .contact .btn{border-color:var(--paper)}
+    .contact .btn.primary{background:var(--acid);border-color:var(--acid);color:var(--ink)}
     .contact-meta{display:flex;justify-content:space-between;gap:20px;margin-top:70px;padding-top:18px;border-top:1px solid #44473f;font:10px var(--mono);color:#a8aa9f;text-transform:uppercase}
+
     footer{padding:20px 0;font:10px var(--mono);color:var(--muted);display:flex;justify-content:space-between}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,var(--max))}.topbar{height:64px}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:22px;z-index:5;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}nav.open{display:flex}.menu{display:block}.hero{padding:72px 0 60px;grid-template-columns:1fr;gap:30px}.hero-side{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.section-head{grid-template-columns:1fr;gap:15px;margin-bottom:32px}.section-head p{grid-column:1}.project-tools{margin-left:0}.services{grid-template-columns:1fr 1fr}.service:not(:nth-child(3n)){border-right:0;padding-right:0}.service:not(:nth-child(3n+1)){padding-left:0}.service:nth-child(odd){border-right:1px solid var(--line);padding-right:16px}.service:nth-child(even){padding-left:16px}.projects{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr;gap:25px}section{padding:72px 0}.contact{padding:68px 0}.contact-meta{margin-top:50px;flex-direction:column}footer{gap:15px;flex-wrap:wrap}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}
+    .reveal.visible{opacity:1;transform:none}
+
+    @media(max-width:760px){
+      .wrap{width:min(100% - 36px,var(--max))}
+      .topbar{height:64px}
+      nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);padding:22px;z-index:5;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}
+      nav.open{display:flex}
+      .menu{display:block}
+      .hero{padding:72px 0 60px;grid-template-columns:1fr;gap:30px}
+      .section-head{grid-template-columns:1fr;gap:15px;margin-bottom:32px}
+      .section-head p{grid-column:1}
+      .project-tools{margin-left:0}
+      .services{grid-template-columns:1fr 1fr}
+      .service:not(:nth-child(3n)){border-right:0;padding-right:0}
+      .service:not(:nth-child(3n+1)){padding-left:0}
+      .service:nth-child(odd){border-right:1px solid var(--line);padding-right:16px}
+      .service:nth-child(even){padding-left:16px}
+      .projects{grid-template-columns:1fr}
+      .about-grid{grid-template-columns:1fr;gap:25px}
+      .outside-grid{grid-template-columns:1fr}
+      .outside-card{min-height:unset}
+      section{padding:72px 0}
+      .contact{padding:68px 0}
+      .contact-meta{margin-top:50px;flex-direction:column}
+      footer{gap:15px;flex-wrap:wrap}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .reveal{opacity:1;transform:none;transition:none}
+      *{transition:none!important}
+    }
   </style>
 </head>
+
 <body>
+
   <header class="wrap topbar">
-    <a class="brand" href="#home"><span>SS</span> SAHREEN SAJJAD</a>
-    <nav id="nav"><a href="#work">Selected work</a><a href="#approach">What I do</a><a href="#about">About</a><a href="#publications">Research</a><a href="#certifications">Certifications</a><a href="#outside">Beyond work</a><a href="#contact">Contact ↗</a></nav>
+    <a class="brand" href="#home">
+      <span>SS</span> SAHREEN SAJJAD
+    </a>
+
+    <nav id="nav">
+      <a href="#work">Selected work</a>
+      <a href="#about">About</a>
+      <a href="#publications">Research</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#outside">Beyond work</a>
+      <a href="https://github.com/sahreen-sajjad" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="#contact">Contact ↗</a>
+    </nav>
+
     <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
   </header>
 
   <main id="home">
+
+    <!-- HERO -->
+
     <div class="wrap hero">
       <canvas class="network-canvas" id="networkCanvas" aria-hidden="true"></canvas>
+
       <div>
         <div class="eyebrow">Data scientist · Aberdeen, UK</div>
-        <h1>Making data<br><span class="outline">make sense.</span></h1>
-        <p class="hero-copy">I’m a data scientist specialising in <strong>machine learning, generative AI and data engineering</strong>. From offshore emissions prediction to NLP and healthcare analytics, I build systems that turn complex data into practical solutions.</p>
-        <div class="actions"><a class="btn primary" href="#work">Explore my work <span>↘</span></a><a class="btn" href="mailto:sahreen.sajjad@gmail.com">Get in touch <span>↗</span></a></div>
+
+        <h1>
+          Making data<br>
+          <span class="outline">make sense.</span>
+        </h1>
+
+        <p class="hero-copy">
+          I’m a data scientist specialising in
+          <strong>machine learning, generative AI and data engineering</strong>.
+          From offshore emissions prediction to NLP and healthcare analytics,
+          I build systems that turn complex data into practical solutions.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#work">
+            Explore my work <span>↘</span>
+          </a>
+
+          <a class="btn" href="mailto:sahreen.sajjad@gmail.com">
+            Get in touch <span>↗</span>
+          </a>
+        </div>
       </div>
     </div>
 
-    <div class="ticker"><div class="wrap"><span>Python</span><i>✳</i><span>Machine learning</span><i>✳</i><span>Industrial analytics</span><i>✳</i><span>Data visualisation</span><i>✳</i><span>SQL</span><i>✳</i><span>Applied research</span></div></div>
-
-    <section id="approach">
+    <div class="ticker">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">01 / What I do</div><div><h2>From messy data to dependable decisions.</h2><p>I enjoy the full journey: understanding a problem, working through imperfect data, building a model or tool, and making sure the result works in practice.</p></div></div>
-        <div class="services reveal">
-          <article class="service"><div class="num">01 — Predictive systems</div><h3>Applied machine learning</h3><p>Building predictive models for complex, real-world systems where accuracy and reliability matter.</p></article>
-          <article class="service"><div class="num">02 — Data foundations</div><h3>Data engineering & pipelines</h3><p>Preparing, validating and transforming operational data into consistent analytical inputs.</p></article>
-          <article class="service"><div class="num">03 — Decision support</div><h3>Analytics & visualisation</h3><p>Turning model outputs and large datasets into clear trends, dashboards and useful insights.</p></article>
-          <article class="service"><div class="num">04 — In production</div><h3>Production problem-solving</h3><p>Investigating defects, edge cases and data issues in systems that need to keep running.</p></article>
-          <article class="service"><div class="num">05 — Exploration</div><h3>Research & experimentation</h3><p>Testing ideas, evaluating approaches and communicating what the evidence actually says.</p></article>
-          <article class="service"><div class="num">06 — Build & iterate</div><h3>Practical data products</h3><p>Developing tools that make analytical workflows more accessible and repeatable.</p></article>
-        </div>
+        <span>Python</span><i>✳</i>
+        <span>Machine learning</span><i>✳</i>
+        <span>Industrial analytics</span><i>✳</i>
+        <span>Data visualisation</span><i>✳</i>
+        <span>SQL</span><i>✳</i>
+        <span>Applied research</span>
       </div>
-    </section>
+    </div>
+
+    <!-- 01 / SELECTED WORK -->
 
     <section id="work">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">02 / Selected work</div><div><h2>A few problems I’ve worked on.</h2><p>Selected project stories. Some work was delivered in a proprietary industrial environment, so the descriptions focus on the problem-solving and outcomes rather than confidential implementation details.</p></div></div>
-        <div class="project-tools reveal" role="group" aria-label="Filter projects">
-          <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="ml">Machine learning</button><button class="filter" data-filter="data">Data systems</button><button class="filter" data-filter="nlp">NLP &amp; GenAI</button><button class="filter" data-filter="agentic">Agentic AI</button><button class="filter" data-filter="research">Research projects</button>
+
+        <div class="section-head reveal">
+          <div class="kicker">01 / Selected work</div>
+
+          <div>
+            <h2>A few problems I’ve worked on.</h2>
+
+            <p>
+              Selected project stories. Some work was delivered in a proprietary
+              industrial environment, so the descriptions focus on the
+              problem-solving and outcomes rather than confidential
+              implementation details.
+            </p>
+          </div>
         </div>
+
+        <div class="project-tools reveal" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All work</button>
+          <button class="filter" data-filter="ml">Machine learning</button>
+          <button class="filter" data-filter="data">Data systems</button>
+          <button class="filter" data-filter="nlp">NLP &amp; GenAI</button>
+          <button class="filter" data-filter="agentic">Agentic AI</button>
+          <button class="filter" data-filter="geospatial">Geospatial</button>
+          <button class="filter" data-filter="research">Research projects</button>
+        </div>
+
         <div class="projects">
+
+          <!-- PROJECT 01: REEL IMPOSTOR -->
+
           <article class="project reveal featured-project" data-category="nlp agentic">
-            <div class="project-top"><span>01 / Agentic AI</span><span>Personal project · Featured</span></div>
-            <div class="project-mark"><svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true"><rect x="20" y="16" width="160" height="68" rx="6" stroke="#171916" stroke-width="2"/><path d="M20 30h160M20 70h160" stroke="#777a70" stroke-width="1.5"/><g fill="#171916"><rect x="30" y="21" width="12" height="5"/><rect x="158" y="21" width="12" height="5"/><rect x="30" y="74" width="12" height="5"/><rect x="158" y="74" width="12" height="5"/></g><g stroke="#171916" stroke-width="1.5"><circle cx="49" cy="50" r="11" fill="#ebeae3"/><circle cx="83" cy="50" r="11" fill="#ebeae3"/><circle cx="117" cy="50" r="11" fill="#d7f36a"/><circle cx="151" cy="50" r="11" fill="#ebeae3"/></g><g fill="#171916" font-size="12" font-family="monospace" text-anchor="middle"><text x="49" y="54">A</text><text x="83" y="54">B</text><text x="117" y="54">?</text><text x="151" y="54">D</text></g></svg></div>
-            <div><h3>Reel Impostor</h3><p>Developed and deployed an interactive multi-agent AI game using LangChain, LangGraph, MCP and FastAPI. Implemented agent orchestration, adversarial reasoning, isolated agent contexts, sequential workflows and guardrails, integrating LLMs with external movie metadata APIs through MCP.</p><div class="tags"><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>Agentic AI</span><span>FastAPI</span><span>Groq</span></div><a class="paper-link" href="https://sahreen-sajjad.github.io/reel-imposter/" target="_blank" rel="noopener noreferrer">Play Reel Impostor ↗</a> &nbsp; <a class="paper-link" href="https://github.com/sahreen-sajjad/reel-imposter" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+
+            <div class="project-top">
+              <span>01 / Agentic AI</span>
+              <span>Personal project · Featured</span>
+            </div>
+
+            <div class="project-mark">
+              <svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true">
+
+                <rect x="20" y="16" width="160" height="68" rx="6" stroke="#171916" stroke-width="2"/>
+
+                <path d="M20 30h160M20 70h160" stroke="#777a70" stroke-width="1.5"/>
+
+                <g fill="#171916">
+                  <rect x="30" y="21" width="12" height="5"/>
+                  <rect x="158" y="21" width="12" height="5"/>
+                  <rect x="30" y="74" width="12" height="5"/>
+                  <rect x="158" y="74" width="12" height="5"/>
+                </g>
+
+                <g stroke="#171916" stroke-width="1.5">
+                  <circle cx="49" cy="50" r="11" fill="#ebeae3"/>
+                  <circle cx="83" cy="50" r="11" fill="#ebeae3"/>
+                  <circle cx="117" cy="50" r="11" fill="#d7f36a"/>
+                  <circle cx="151" cy="50" r="11" fill="#ebeae3"/>
+                </g>
+
+                <g fill="#171916" font-size="12" font-family="monospace" text-anchor="middle">
+                  <text x="49" y="54">A</text>
+                  <text x="83" y="54">B</text>
+                  <text x="117" y="54">?</text>
+                  <text x="151" y="54">D</text>
+                </g>
+
+              </svg>
+            </div>
+
+            <div>
+              <h3>Reel Impostor</h3>
+
+              <p>
+                Developed and deployed an interactive multi-agent AI game using
+                LangChain, LangGraph, MCP and FastAPI. Implemented agent
+                orchestration, adversarial reasoning, isolated agent contexts,
+                sequential workflows and guardrails, integrating LLMs with
+                external movie metadata APIs through MCP.
+              </p>
+
+              <div class="tags">
+                <span>LangChain</span>
+                <span>LangGraph</span>
+                <span>MCP</span>
+                <span>Agentic AI</span>
+                <span>FastAPI</span>
+                <span>Groq</span>
+              </div>
+
+              <a class="paper-link" href="https://sahreen-sajjad.github.io/reel-imposter/" target="_blank" rel="noopener noreferrer">
+                Play Reel Impostor ↗
+              </a>
+
+              &nbsp;
+
+              <a class="paper-link" href="https://github.com/sahreen-sajjad/reel-imposter" target="_blank" rel="noopener noreferrer">
+                Source code ↗
+              </a>
+            </div>
+
           </article>
-          <article class="project reveal featured-project" data-category="nlp agentic">
-            <div class="project-top"><span>02 / Agentic AI</span><span>Personal project · Featured</span></div>
-            <div class="project-mark"><svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true"><g stroke="#777a70" stroke-width="1.1"><circle cx="100" cy="50" r="42"/><ellipse cx="100" cy="50" rx="21" ry="42"/><path d="M58 50h84M65 28h70M65 72h70M100 8v84"/><path d="M30 75L77 42 122 61 170 20" stroke-dasharray="4 4"/></g><g fill="#171916"><circle cx="30" cy="75" r="4"/><circle cx="77" cy="42" r="4"/><circle cx="122" cy="61" r="4"/></g><path d="M170 8a12 12 0 0 0-12 12c0 8 12 20 12 20s12-12 12-20a12 12 0 0 0-12-12Z" fill="#d7f36a" stroke="#171916" stroke-width="1.5"/><circle cx="170" cy="20" r="4" fill="#171916"/></svg></div>
-            <div><h3>GeoQuest AI</h3><p>Built a GeoGuessr-inspired geography game using LangChain, LangGraph, MCP and FastAPI. Multi-agent orchestration and workflows power geographical reasoning, contextual hint generation, guess evaluation and adaptive difficulty, supported by RAG and FAISS retrieval.</p><div class="tags"><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>Agentic AI</span><span>FastAPI</span><span>RAG / FAISS</span></div><a class="paper-link" href="https://sahreen-sajjad.github.io/geoquest-ai/" target="_blank" rel="noopener noreferrer">Play GeoQuest AI ↗</a></div>
+
+          <!-- PROJECT 02: GEOQUEST AI -->
+
+          <article class="project reveal featured-project" data-category="nlp agentic geospatial">
+
+            <div class="project-top">
+              <span>02 / Agentic AI</span>
+              <span>Personal project · Featured</span>
+            </div>
+
+            <div class="project-mark">
+
+              <svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true">
+
+                <g stroke="#777a70" stroke-width="1.1">
+                  <circle cx="100" cy="50" r="42"/>
+                  <ellipse cx="100" cy="50" rx="21" ry="42"/>
+                  <path d="M58 50h84M65 28h70M65 72h70M100 8v84"/>
+                  <path d="M30 75L77 42 122 61 170 20" stroke-dasharray="4 4"/>
+                </g>
+
+                <g fill="#171916">
+                  <circle cx="30" cy="75" r="4"/>
+                  <circle cx="77" cy="42" r="4"/>
+                  <circle cx="122" cy="61" r="4"/>
+                </g>
+
+                <path d="M170 8a12 12 0 0 0-12 12c0 8 12 20 12 20s12-12 12-20a12 12 0 0 0-12-12Z" fill="#d7f36a" stroke="#171916" stroke-width="1.5"/>
+
+                <circle cx="170" cy="20" r="4" fill="#171916"/>
+
+              </svg>
+
+            </div>
+
+            <div>
+              <h3>GeoQuest AI</h3>
+
+              <p>
+                Built a GeoGuessr-inspired geography game using LangChain,
+                LangGraph, MCP and FastAPI. Multi-agent orchestration and
+                workflows power geographical reasoning, contextual hint
+                generation, guess evaluation and adaptive difficulty,
+                supported by RAG and FAISS retrieval.
+              </p>
+
+              <div class="tags">
+                <span>LangChain</span>
+                <span>LangGraph</span>
+                <span>MCP</span>
+                <span>Agentic AI</span>
+                <span>FastAPI</span>
+                <span>RAG / FAISS</span>
+              </div>
+
+              <a class="paper-link" href="https://sahreen-sajjad.github.io/geoquest-ai/" target="_blank" rel="noopener noreferrer">
+                Play GeoQuest AI ↗
+              </a>
+            </div>
+
           </article>
+
+          <!-- PROJECT 03: REELATIVITY -->
 
           <article class="project reveal featured-project" data-category="data">
-            <div class="project-top"><span>03 / Data engineering</span><span>Personal project · Featured</span></div>
-            <div class="project-mark"><svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true"><g stroke="#777a70" stroke-width="1.5"><path d="M20 50L60 22 100 50 140 78 180 50M60 22L140 78M20 50L60 78 100 50 140 22 180 50"/></g><path d="M20 50L60 22 100 50 140 78 180 50" stroke="#9db83d" stroke-width="3"/><g fill="#d7f36a" stroke="#171916" stroke-width="1.5"><circle cx="20" cy="50" r="7"/><circle cx="60" cy="22" r="6"/><circle cx="100" cy="50" r="7"/><circle cx="140" cy="78" r="6"/><circle cx="180" cy="50" r="7"/></g><g fill="#171916"><circle cx="60" cy="78" r="4"/><circle cx="140" cy="22" r="4"/></g></svg></div>
-            <div><h3>Reelativity — Six Degrees of Cinema</h3><p>Built an end-to-end data engineering pipeline using TMDB APIs, PySpark, Databricks, Delta Lake and Snowflake. Implemented Medallion Architecture, historical backfills, data validation and idempotent MERGE operations orchestrated with Apache Airflow. Developed a graph-based cinema game using NetworkX and FastAPI, containerised with Docker and deployed on local Kubernetes, with GitHub Actions CI.</p><div class="tags"><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>Snowflake</span><span>Airflow</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>FastAPI</span><span>NetworkX</span></div><a class="paper-link" href="https://github.com/sahreen-sajjad/reelativity" target="_blank" rel="noopener noreferrer">Source code ↗</a></div>
+
+            <div class="project-top">
+              <span>03 / Data engineering</span>
+              <span>Personal project · Featured</span>
+            </div>
+
+            <div class="project-mark">
+
+              <svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true">
+
+                <g stroke="#777a70" stroke-width="1.5">
+                  <path d="M20 50L60 22 100 50 140 78 180 50M60 22L140 78M20 50L60 78 100 50 140 22 180 50"/>
+                </g>
+
+                <path d="M20 50L60 22 100 50 140 78 180 50" stroke="#9db83d" stroke-width="3"/>
+
+                <g fill="#d7f36a" stroke="#171916" stroke-width="1.5">
+                  <circle cx="20" cy="50" r="7"/>
+                  <circle cx="60" cy="22" r="6"/>
+                  <circle cx="100" cy="50" r="7"/>
+                  <circle cx="140" cy="78" r="6"/>
+                  <circle cx="180" cy="50" r="7"/>
+                </g>
+
+                <g fill="#171916">
+                  <circle cx="60" cy="78" r="4"/>
+                  <circle cx="140" cy="22" r="4"/>
+                </g>
+
+              </svg>
+
+            </div>
+
+            <div>
+              <h3>Reelativity — Six Degrees of Cinema</h3>
+
+              <p>
+                Built an end-to-end data engineering pipeline using TMDB APIs,
+                PySpark, Databricks, Delta Lake and Snowflake. Implemented
+                Medallion Architecture, historical backfills, data validation
+                and idempotent MERGE operations orchestrated with Apache Airflow.
+                Developed a graph-based cinema game using NetworkX and FastAPI,
+                containerised with Docker and deployed on local Kubernetes,
+                with GitHub Actions CI.
+              </p>
+
+              <div class="tags">
+                <span>Databricks</span>
+                <span>PySpark</span>
+                <span>Delta Lake</span>
+                <span>Snowflake</span>
+                <span>Airflow</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>GitHub Actions</span>
+                <span>FastAPI</span>
+                <span>NetworkX</span>
+              </div>
+
+              <a class="paper-link" href="https://github.com/sahreen-sajjad/reelativity" target="_blank" rel="noopener noreferrer">
+                Source code ↗
+              </a>
+            </div>
+
           </article>
 
-          <article class="project reveal" data-category="ml">
-            <div class="project-top"><span>04 / Predictive ML</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div><h3>Predictive Emissions Monitoring</h3><p>Developed a near-real-time predictive emissions monitoring system for a leading oil and gas company, modelling NOx, CO and SOx from offshore operational time-series data using GAN-based augmentation and recurrent neural networks.</p><div class="tags"><span>GANs</span><span>RNNs</span><span>Time series</span><span>Python</span></div></div>
+          <!-- PROJECT 04: NETT HIER -->
+
+          <article class="project reveal featured-project" data-category="data geospatial">
+
+            <div class="project-top">
+              <span>04 / Geospatial &amp; Data</span>
+              <span>Personal project · Featured</span>
+            </div>
+
+            <div class="project-mark">
+
+              <svg viewBox="0 0 200 100" width="200" height="100" fill="none" aria-hidden="true">
+
+                <g stroke="#777a70" stroke-width="1.1">
+                  <circle cx="100" cy="50" r="42"/>
+                  <ellipse cx="100" cy="50" rx="21" ry="42"/>
+                  <path d="M58 50h84M65 28h70M65 72h70M100 8v84"/>
+                </g>
+
+                <g stroke="#9db83d" stroke-width="1.5" stroke-dasharray="3 4">
+                  <path d="M78 27Q100 5 121 44"/>
+                  <path d="M121 44Q130 65 94 65"/>
+                  <path d="M94 65Q55 50 78 27"/>
+                </g>
+
+                <g fill="#d7f36a" stroke="#171916" stroke-width="1.5">
+                  <path d="M78 18a9 9 0 0 0-9 9c0 6 9 15 9 15s9-9 9-15a9 9 0 0 0-9-9Z"/>
+                  <path d="M121 35a9 9 0 0 0-9 9c0 6 9 15 9 15s9-9 9-15a9 9 0 0 0-9-9Z"/>
+                  <path d="M94 56a9 9 0 0 0-9 9c0 6 9 15 9 15s9-9 9-15a9 9 0 0 0-9-9Z"/>
+                </g>
+
+                <g fill="#171916">
+                  <circle cx="78" cy="27" r="3"/>
+                  <circle cx="121" cy="44" r="3"/>
+                  <circle cx="94" cy="65" r="3"/>
+                </g>
+
+                <g transform="translate(138 10) rotate(12)">
+                  <rect width="51" height="28" rx="2" fill="#d7f36a" stroke="#171916" stroke-width="1.2"/>
+                  <text x="5" y="11" font-size="7" font-weight="700" font-family="monospace" fill="#171916">NETT</text>
+                  <text x="5" y="21" font-size="9" font-weight="700" font-family="monospace" fill="#171916">HIER.</text>
+                </g>
+
+              </svg>
+
+            </div>
+
+            <div>
+              <h3>Nett Hier — Global Sticker Tracker</h3>
+
+              <p>
+                Developed and deployed a crowdsourced geospatial platform
+                for tracking sightings of the iconic Baden-Württemberg
+                "Nett hier" sticker around the world. Built an interactive
+                globe that allows users to upload photographs, submit
+                geographical locations and explore sightings worldwide.
+                Integrated a FastAPI backend, Supabase database and
+                cloud-hosted frontend to support community-driven data
+                collection and geospatial visualisation.
+              </p>
+
+              <div class="tags">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Geospatial</span>
+                <span>Supabase</span>
+                <span>PostgreSQL</span>
+                <span>Cloudflare Pages</span>
+                <span>Render</span>
+                <span>JavaScript</span>
+              </div>
+
+              <a class="paper-link" href="https://netthier.pages.dev/" target="_blank" rel="noopener noreferrer">
+                Explore Nett Hier ↗
+              </a>
+
+              &nbsp;
+
+              <a class="paper-link" href="https://github.com/sahreen-sajjad/nett-hier" target="_blank" rel="noopener noreferrer">
+                Source code ↗
+              </a>
+            </div>
+
           </article>
+
+          <!-- PROJECT 05: PREDICTIVE EMISSIONS MONITORING -->
+
+          <article class="project reveal" data-category="ml">
+
+            <div class="project-top">
+              <span>05 / Predictive ML</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <div>
+              <h3>Predictive Emissions Monitoring</h3>
+
+              <p>
+                Developed a near-real-time predictive emissions monitoring
+                system for a leading oil and gas company, modelling NOx,
+                CO and SOx from offshore operational time-series data
+                using GAN-based augmentation and recurrent neural networks.
+              </p>
+
+              <div class="tags">
+                <span>GANs</span>
+                <span>RNNs</span>
+                <span>Time series</span>
+                <span>Python</span>
+              </div>
+            </div>
+
+          </article>
+
+          <!-- PROJECT 06: INDUSTRIAL EMISSIONS DATA PLATFORM -->
+
           <article class="project reveal" data-category="data">
-            <div class="project-top"><span>05 / Data engineering</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="network"></div></div>
-            <div><h3>Industrial Emissions Data Platform</h3><p>Built end-to-end, near-real-time data pipelines for leading energy companies, supporting emissions calculations, trend analysis and data-driven operational recommendations. Used Python, SQL, Snowflake and Microsoft Azure for ingestion, processing and validation.</p><div class="tags"><span>Python</span><span>SQL</span><span>Snowflake</span><span>Azure</span></div></div>
+
+            <div class="project-top">
+              <span>06 / Data engineering</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="network"></div>
+            </div>
+
+            <div>
+              <h3>Industrial Emissions Data Platform</h3>
+
+              <p>
+                Built end-to-end, near-real-time data pipelines for leading
+                energy companies, supporting emissions calculations, trend
+                analysis and data-driven operational recommendations.
+                Used Python, SQL, Snowflake and Microsoft Azure for
+                ingestion, processing and validation.
+              </p>
+
+              <div class="tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Snowflake</span>
+                <span>Azure</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 07: SAFETY OBSERVATIONS ANALYTICS -->
+
           <article class="project reveal" data-category="nlp">
-            <div class="project-top"><span>06 / NLP</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="pulse"><svg viewBox="0 0 160 75" fill="none"><path d="M2 48 L24 48 L34 44 L43 50 L54 14 L65 65 L76 35 L87 48 L101 48 L111 28 L121 54 L132 45 L158 45" stroke="#171916" stroke-width="2.5"/></svg></div></div>
-            <div><h3>Safety Observations Analytics</h3><p>Applied RAG, BERTopic and LDA to unstructured safety observations and incident data for a major enterprise client to identify recurring themes, patterns and trends.</p><div class="tags"><span>RAG</span><span>BERTopic</span><span>LDA</span><span>NLP</span></div></div>
+
+            <div class="project-top">
+              <span>07 / NLP</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="pulse">
+                <svg viewBox="0 0 160 75" fill="none">
+                  <path d="M2 48 L24 48 L34 44 L43 50 L54 14 L65 65 L76 35 L87 48 L101 48 L111 28 L121 54 L132 45 L158 45" stroke="#171916" stroke-width="2.5"/>
+                </svg>
+              </div>
+            </div>
+
+            <div>
+              <h3>Safety Observations Analytics</h3>
+
+              <p>
+                Applied RAG, BERTopic and LDA to unstructured safety
+                observations and incident data for a major enterprise
+                client to identify recurring themes, patterns and trends.
+              </p>
+
+              <div class="tags">
+                <span>RAG</span>
+                <span>BERTopic</span>
+                <span>LDA</span>
+                <span>NLP</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 08: AI-POWERED SAFETY ANALYTICS -->
+
           <article class="project reveal" data-category="nlp agentic">
-            <div class="project-top"><span>07 / Generative AI</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="network"></div></div>
-            <div><h3>AI-powered Safety Analytics</h3><p>Developed LLM-powered workflows for a leading consumer health company using GPT-4 APIs, prompt engineering and agents to automate safety-data extraction, classification and analysis.</p><div class="tags"><span>GPT-4</span><span>Prompt engineering</span><span>Agents</span><span>CI/CD</span></div></div>
+
+            <div class="project-top">
+              <span>08 / Generative AI</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="network"></div>
+            </div>
+
+            <div>
+              <h3>AI-powered Safety Analytics</h3>
+
+              <p>
+                Developed LLM-powered workflows for a leading consumer
+                health company using GPT-4 APIs, prompt engineering and
+                agents to automate safety-data extraction, classification
+                and analysis.
+              </p>
+
+              <div class="tags">
+                <span>GPT-4</span>
+                <span>Prompt engineering</span>
+                <span>Agents</span>
+                <span>CI/CD</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 09: LOW-CARBON PROJECT CLASSIFICATION -->
+
           <article class="project reveal" data-category="ml">
-            <div class="project-top"><span>08 / Classification</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div><h3>Low-carbon Project Classification</h3><p>Used decision trees and XGBoost to infer classification criteria for projects contributing to the Low Carbon Economy Transition.</p><div class="tags"><span>Decision trees</span><span>XGBoost</span><span>Classification</span></div></div>
+
+            <div class="project-top">
+              <span>09 / Classification</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <div>
+              <h3>Low-carbon Project Classification</h3>
+
+              <p>
+                Used decision trees and XGBoost to infer classification
+                criteria for projects contributing to the Low Carbon
+                Economy Transition.
+              </p>
+
+              <div class="tags">
+                <span>Decision trees</span>
+                <span>XGBoost</span>
+                <span>Classification</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 10: EPILEPSY PREDICTION -->
+
           <article class="project reveal" data-category="ml">
-            <div class="project-top"><span>09 / Healthcare</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="pulse"><svg viewBox="0 0 160 75" fill="none"><path d="M2 48 L24 48 L34 44 L43 50 L54 14 L65 65 L76 35 L87 48 L101 48 L111 28 L121 54 L132 45 L158 45" stroke="#171916" stroke-width="2.5"/></svg></div></div>
-            <div><h3>Epilepsy Prediction</h3><p>Developed machine-learning and RNN approaches to epilepsy prediction for a diagnostic healthcare provider, with interactive Tableau dashboards to support radiologists’ analysis.</p><div class="tags"><span>RNNs</span><span>Healthcare</span><span>Tableau</span></div></div>
+
+            <div class="project-top">
+              <span>10 / Healthcare</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="pulse">
+                <svg viewBox="0 0 160 75" fill="none">
+                  <path d="M2 48 L24 48 L34 44 L43 50 L54 14 L65 65 L76 35 L87 48 L101 48 L111 28 L121 54 L132 45 L158 45" stroke="#171916" stroke-width="2.5"/>
+                </svg>
+              </div>
+            </div>
+
+            <div>
+              <h3>Epilepsy Prediction</h3>
+
+              <p>
+                Developed machine-learning and RNN approaches to epilepsy
+                prediction for a diagnostic healthcare provider, with
+                interactive Tableau dashboards to support radiologists’
+                analysis.
+              </p>
+
+              <div class="tags">
+                <span>RNNs</span>
+                <span>Healthcare</span>
+                <span>Tableau</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 11: IMAGE CAPTIONING -->
+
           <article class="project reveal" data-category="research">
-            <div class="project-top"><span>10 / Academic project</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="network"></div></div>
-            <div><h3>Image Captioning With Attention</h3><p>Built an image-captioning pipeline using autoencoders, attention mechanisms and nearest-neighbour methods on ARMBench and MS COCO datasets.</p><div class="tags"><span>Computer vision</span><span>Attention</span><span>Autoencoders</span></div></div>
+
+            <div class="project-top">
+              <span>11 / Academic project</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="network"></div>
+            </div>
+
+            <div>
+              <h3>Image Captioning With Attention</h3>
+
+              <p>
+                Built an image-captioning pipeline using autoencoders,
+                attention mechanisms and nearest-neighbour methods
+                on ARMBench and MS COCO datasets.
+              </p>
+
+              <div class="tags">
+                <span>Computer vision</span>
+                <span>Attention</span>
+                <span>Autoencoders</span>
+              </div>
+            </div>
+
           </article>
+
+          <!-- PROJECT 12: MOVIE GENRE PREDICTION -->
+
           <article class="project reveal" data-category="research">
-            <div class="project-top"><span>11 / Academic project</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div><h3>Movie Genre Prediction</h3><p>Compared classical ML, clustering and transformer approaches, including BERT, for predicting movie genres from Cornell Movie Dataset dialogues.</p><div class="tags"><span>NLP</span><span>BERT</span><span>SVM</span><span>Transformers</span></div></div>
+
+            <div class="project-top">
+              <span>12 / Academic project</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="bars">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <div>
+              <h3>Movie Genre Prediction</h3>
+
+              <p>
+                Compared classical ML, clustering and transformer approaches,
+                including BERT, for predicting movie genres from Cornell
+                Movie Dataset dialogues.
+              </p>
+
+              <div class="tags">
+                <span>NLP</span>
+                <span>BERT</span>
+                <span>SVM</span>
+                <span>Transformers</span>
+              </div>
+            </div>
+
           </article>
-                  <article class="project reveal" data-category="nlp">
-            <div class="project-top"><span>12 / Academic NLP project</span><span>Selected work</span></div>
-            <div class="project-mark"><div class="network"></div></div>
-            <div><h3>Topic Modelling On Tweets Using Single Pass Clustering And LDA</h3><p>Explored themes in a tweets dataset using Single Pass Clustering and Latent Dirichlet Allocation (LDA) to group related posts and discover underlying topics.</p><div class="tags"><span>NLP</span><span>Single Pass Clustering</span><span>LDA</span><span>Topic Modelling</span></div></div>
+
+          <!-- PROJECT 13: TOPIC MODELLING -->
+
+          <article class="project reveal" data-category="nlp research">
+
+            <div class="project-top">
+              <span>13 / Academic NLP project</span>
+              <span>Selected work</span>
+            </div>
+
+            <div class="project-mark">
+              <div class="network"></div>
+            </div>
+
+            <div>
+              <h3>Topic Modelling On Tweets Using Single Pass Clustering And LDA</h3>
+
+              <p>
+                Explored themes in a tweets dataset using Single Pass
+                Clustering and Latent Dirichlet Allocation (LDA) to
+                group related posts and discover underlying topics.
+              </p>
+
+              <div class="tags">
+                <span>NLP</span>
+                <span>Single Pass Clustering</span>
+                <span>LDA</span>
+                <span>Topic Modelling</span>
+              </div>
+            </div>
+
           </article>
-</div>
+
+        </div>
       </div>
     </section>
 
+    <!-- 02 / ABOUT -->
+
     <section id="about">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">03 / A little about me</div><div><h2>Curious by nature. Practical by design.</h2></div></div>
+
+        <div class="section-head reveal">
+          <div class="kicker">02 / A little about me</div>
+
+          <div>
+            <h2>Curious by nature. Practical by design.</h2>
+          </div>
+        </div>
+
         <div class="about-grid">
-          <div class="about-text reveal">I’m interested in the space where <em>data meets the physical world</em> — where the inputs are imperfect, the systems are complex, and the answer needs to work beyond a notebook.</div>
-          <div class="reveal"><p class="about-detail">I earned an MSc in Data Science from the University of Glasgow and a BE in Information Science (First Class with Distinction) from R.V. College of Engineering. My experience spans industrial emissions analytics, generative AI, NLP and healthcare prediction. I like understanding how things work, asking awkward questions of data, and building solutions that stand up to real-world use.</p>
-            <div class="facts"><div class="fact"><small>Master’s Degree · 2022–2023</small><b>MSc Data Science </b><small>University of Glasgow, UK</small></div><div class="fact"><small>Bachelor’s Degree · 2018–2022</small><b>BE Information Science · First Class with Distinction</b><small>R.V. College of Engineering, India</small></div><div class="fact"><small>Based in</small><b>Aberdeen, UK</b></div></div>
+
+          <div class="about-text reveal">
+            I’m interested in the space where
+            <em>data meets the physical world</em> —
+            where the inputs are imperfect, the systems are complex,
+            and the answer needs to work beyond a notebook.
+          </div>
+
+          <div class="reveal">
+
+            <p class="about-detail">
+              I earned an MSc in Data Science from the University of Glasgow
+              and a BE in Information Science (First Class with Distinction)
+              from R.V. College of Engineering. My experience spans
+              industrial emissions analytics, generative AI, NLP and
+              healthcare prediction. I like understanding how things work,
+              asking awkward questions of data, and building solutions
+              that stand up to real-world use.
+            </p>
+
+            <div class="facts">
+
+              <div class="fact">
+                <small>Master’s Degree · 2022–2023</small>
+                <b>MSc Data Science</b>
+                <small>University of Glasgow, UK</small>
+              </div>
+
+              <div class="fact">
+                <small>Bachelor’s Degree · 2018–2022</small>
+                <b>BE Information Science · First Class with Distinction</b>
+                <small>R.V. College of Engineering, India</small>
+              </div>
+
+              <div class="fact">
+                <small>Based in</small>
+                <b>Aberdeen, UK</b>
+              </div>
+
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- 03 / PUBLICATIONS -->
+
     <section id="publications">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">04 / Publications</div><div><h2>Published research.</h2><p>Research work spanning generative music and cloud security.</p></div></div>
+
+        <div class="section-head reveal">
+          <div class="kicker">03 / Publications</div>
+
+          <div>
+            <h2>Published research.</h2>
+            <p>Research work spanning generative music and cloud security.</p>
+          </div>
+        </div>
+
         <div class="services reveal">
-          <article class="service"><div class="num">2021 · IEEE Xplore · ICSES</div><h3>Music Generation for Novices using RNN</h3><p>Published at the International Conference on Innovative Computing, Intelligent Communication, and Smart Electrical Systems. <a class="paper-link" href="https://doi.org/10.1109/ICSES52305.2021.9633906" target="_blank" rel="noopener noreferrer">Read paper ↗</a></p></article>
-          <article class="service"><div class="num">2021 · IJIRSET · Vol. 10, Issue 10</div><h3>Cloud Security: Challenges and Concerns</h3><p>Research publication examining cloud security challenges and concerns. <a class="paper-link" href="https://www.ijirset.com/upload/2021/october/68_Cloud_NC.pdf" target="_blank" rel="noopener noreferrer">View publication ↗</a></p></article>
+
+          <article class="service">
+
+            <div class="num">2021 · IEEE Xplore · ICSES</div>
+
+            <h3>Music Generation for Novices using RNN</h3>
+
+            <p>
+              Published at the International Conference on Innovative
+              Computing, Intelligent Communication, and Smart Electrical
+              Systems.
+
+              <a class="paper-link" href="https://doi.org/10.1109/ICSES52305.2021.9633906" target="_blank" rel="noopener noreferrer">
+                Read paper ↗
+              </a>
+            </p>
+
+          </article>
+
+          <article class="service">
+
+            <div class="num">2021 · IJIRSET · Vol. 10, Issue 10</div>
+
+            <h3>Cloud Security: Challenges and Concerns</h3>
+
+            <p>
+              Research publication examining cloud security challenges
+              and concerns.
+
+              <a class="paper-link" href="https://www.ijirset.com/upload/2021/october/68_Cloud_NC.pdf" target="_blank" rel="noopener noreferrer">
+                View publication ↗
+              </a>
+            </p>
+
+          </article>
+
         </div>
       </div>
     </section>
+
+    <!-- 04 / CERTIFICATIONS -->
 
     <section id="certifications">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">05 / Certifications</div><div><h2>Continually learning.</h2><p>Professional certification and technical coursework.</p></div></div>
-        <div class="services reveal">
-          <article class="service"><div class="num">Microsoft · Cloud &amp; AI</div><h3>Azure Data Scientist Associate</h3><p>Professional certification in building, training and deploying machine-learning solutions on Azure. <a class="paper-link" href="https://learn.microsoft.com/en-us/users/sahreensajjad-6218/credentials/76007c5036d35438?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer">View certificate ↗</a></p></article>
-          <article class="service"><div class="num">Coursera · University of Minnesota</div><h3>Software Development Processes And Methodologies</h3><p>Coursework in software development lifecycles, Agile, Waterfall, requirements and testing. <a class="paper-link" href="https://coursera.org/share/894e921e10d8c56e64600fd8b27c27c8" target="_blank" rel="noopener noreferrer">View certificate ↗</a></p></article>
+
+        <div class="section-head reveal">
+          <div class="kicker">04 / Certifications</div>
+
+          <div>
+            <h2>Continually learning.</h2>
+            <p>Professional certification and technical coursework.</p>
+          </div>
         </div>
-        <p class="about-detail" style="margin-top:18px"></p>
+
+        <div class="services reveal">
+
+          <article class="service">
+
+            <div class="num">Microsoft · Cloud &amp; AI</div>
+
+            <h3>Azure Data Scientist Associate</h3>
+
+            <p>
+              Professional certification in building, training and deploying
+              machine-learning solutions on Azure.
+
+              <a class="paper-link" href="https://learn.microsoft.com/en-us/users/sahreensajjad-6218/credentials/76007c5036d35438?ref=https%3A%2F%2Fwww.linkedin.com%2F" target="_blank" rel="noopener noreferrer">
+                View certificate ↗
+              </a>
+            </p>
+
+          </article>
+
+          <article class="service">
+
+            <div class="num">Coursera · University of Minnesota</div>
+
+            <h3>Software Development Processes And Methodologies</h3>
+
+            <p>
+              Coursework in software development lifecycles, Agile,
+              Waterfall, requirements and testing.
+
+              <a class="paper-link" href="https://coursera.org/share/894e921e10d8c56e64600fd8b27c27c8" target="_blank" rel="noopener noreferrer">
+                View certificate ↗
+              </a>
+            </p>
+
+          </article>
+
+        </div>
       </div>
     </section>
 
+    <!-- 05 / TOOLKIT -->
+
     <section id="toolkit">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">06 / Toolkit</div><div><h2>The tools behind the work.</h2><p>A working toolkit across data analysis, machine learning, databases and visualisation.</p></div></div>
-        <div class="skills reveal"><span>Python</span><span>Pandas</span><span>SQL</span><span>Scikit-learn</span><span>TensorFlow / Keras</span><span>Plotly</span><span>Shiny</span><span>Azure</span><span>Git</span><span>Poetry</span><span>SSMS</span><span>Time-series data</span><span>Model deployment</span><span>Data visualisation</span><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>MCP</span><span>FastAPI</span><span>FAISS</span><span>BERTopic</span><span>XGBoost</span><span>Snowflake</span><span>Hugging Face</span><span>Docker</span><span>Power BI</span><span>Tableau</span></div>
+
+        <div class="section-head reveal">
+          <div class="kicker">05 / Toolkit</div>
+
+          <div>
+            <h2>The tools behind the work.</h2>
+
+            <p>
+              A working toolkit across data analysis, machine learning,
+              databases and visualisation.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills reveal">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>SQL</span>
+          <span>Scikit-learn</span>
+          <span>TensorFlow / Keras</span>
+          <span>Plotly</span>
+          <span>Shiny</span>
+          <span>Azure</span>
+          <span>Git</span>
+          <span>Poetry</span>
+          <span>SSMS</span>
+          <span>Time-series data</span>
+          <span>Model deployment</span>
+          <span>Data visualisation</span>
+          <span>RAG</span>
+          <span>LangChain</span>
+          <span>LangGraph</span>
+          <span>MCP</span>
+          <span>FastAPI</span>
+          <span>FAISS</span>
+          <span>BERTopic</span>
+          <span>XGBoost</span>
+          <span>Snowflake</span>
+          <span>Hugging Face</span>
+          <span>Docker</span>
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>Databricks</span>
+          <span>PySpark</span>
+          <span>Apache Airflow</span>
+          <span>Delta Lake</span>
+          <span>Kubernetes</span>
+          <span>GitHub Actions</span>
+          <span>Supabase</span>
+          <span>PostgreSQL</span>
+          <span>Cloudflare Pages</span>
+          <span>Render</span>
+          <span>JavaScript</span>
+          <span>Geospatial Analytics</span>
+        </div>
+
       </div>
     </section>
+
+    <!-- 06 / BEYOND THE CODE -->
+
     <section id="outside">
       <div class="wrap">
-        <div class="section-head reveal"><div class="kicker">07 / Beyond the code</div><div><h2>When I’m not looking at data.</h2><p>I'm kind of still looking at data.</p></div></div>
+
+        <div class="section-head reveal">
+          <div class="kicker">06 / Beyond the code</div>
+
+          <div>
+            <h2>When I’m not looking at data.</h2>
+            <p>I'm kind of still looking at data.</p>
+          </div>
+        </div>
+
         <div class="outside-grid">
-          <article class="outside-card reveal"><div class="outside-icon">◎</div><h3>GeoGuessr</h3><p>I love playing GeoGuessr — figuring out where in the world I’ve landed from a road sign, a landscape or a tiny detail. That interest inspired me to build GeoQuest AI, my own agent-powered geography game.</p><a class="paper-link" href="https://sahreen-sajjad.github.io/geoquest-ai/" target="_blank" rel="noopener noreferrer">Play GeoQuest AI ↗</a></article>
-          <article class="outside-card reveal"><div class="outside-icon">▣</div><h3>Film Club</h3><p>I host a film club where we pick themes, watch films and share opinions — sometimes very strong ones. Some of my favourite films are <em>Into the Wild</em>, <em>Trainspotting</em> and <em>City of God</em>.</p><a class="paper-link" href="https://sahreen-sajjad.github.io/filmclub/" target="_blank" rel="noopener noreferrer">Visit Film Club ↗</a></article>
+
+          <article class="outside-card reveal">
+
+            <div class="outside-icon">◎</div>
+
+            <h3>GeoGuessr</h3>
+
+            <p>
+              I love playing GeoGuessr — figuring out where in the world
+              I’ve landed from a road sign, a landscape or a tiny detail.
+              That interest inspired me to build GeoQuest AI, my own
+              agent-powered geography game.
+            </p>
+
+            <a class="paper-link" href="https://sahreen-sajjad.github.io/geoquest-ai/" target="_blank" rel="noopener noreferrer">
+              Play GeoQuest AI ↗
+            </a>
+
+          </article>
+
+          <article class="outside-card reveal">
+
+            <div class="outside-icon">▣</div>
+
+            <h3>Film Club</h3>
+
+            <p>
+              I host a film club where we pick themes, watch films and
+              share opinions — sometimes very strong ones. Some of my
+              favourite films are <em>Into the Wild</em>,
+              <em>Trainspotting</em> and <em>City of God</em>.
+            </p>
+
+            <a class="paper-link" href="https://sahreen-sajjad.github.io/filmclub/" target="_blank" rel="noopener noreferrer">
+              Visit Film Club ↗
+            </a>
+
+          </article>
+
         </div>
       </div>
     </section>
 
   </main>
 
+  <!-- 07 / CONTACT -->
+
   <section class="contact" id="contact">
     <div class="wrap">
-      <div class="kicker">08 / Contact</div>
+
+      <div class="kicker">07 / Contact</div>
+
       <h2>Have an interesting problem? Let's talk.</h2>
-      <p style="color:#b8bab0;max-width:480px;line-height:1.7">I’m always happy to connect about data science, machine learning, interesting projects or new opportunities.</p>
-      <div class="actions"><a class="btn primary" href="mailto:sahreen.sajjad@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/sahreen-sajjad-18b250289/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
-      <div class="contact-meta"><span>Aberdeen, United Kingdom</span><span>Open to interesting conversations</span><span>© <span id="year"></span> Sahreen Sajjad</span></div>
+
+      <p style="color:#b8bab0;max-width:480px;line-height:1.7">
+        I’m always happy to connect about data science, machine learning,
+        interesting projects or new opportunities.
+      </p>
+
+      <div class="actions">
+
+        <a class="btn primary" href="mailto:sahreen.sajjad@gmail.com">
+          Email me ↗
+        </a>
+
+        <a class="btn" href="https://www.linkedin.com/in/sahreen-sajjad-18b250289/" target="_blank" rel="noopener noreferrer">
+          LinkedIn ↗
+        </a>
+
+        <a class="btn" href="https://github.com/sahreen-sajjad" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+
+      </div>
+
+      <div class="contact-meta">
+        <span>Aberdeen, United Kingdom</span>
+        <span>Open to interesting conversations</span>
+        <span>© <span id="year"></span> Sahreen Sajjad</span>
+      </div>
+
     </div>
   </section>
-  <footer class="wrap"><span>Designed & built with care.</span><a href="#home">Back to top ↑</a></footer>
+
+  <footer class="wrap">
+    <span>Designed & built with care.</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 
   <script>
 
-    // Lightweight animated particle network, drawn behind the introduction.
+    // Animated particle network behind the hero section.
+
     (() => {
+
       const canvas = document.getElementById('networkCanvas');
       const hero = canvas.closest('.hero');
       const ctx = canvas.getContext('2d');
-      const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let w = 0, h = 0, dots = [], raf;
-      const mouse = {x: null, y: null};
+
+      const reducedMotion = matchMedia(
+        '(prefers-reduced-motion: reduce)'
+      ).matches;
+
+      let w = 0;
+      let h = 0;
+      let dots = [];
+      let raf;
+
+      const mouse = {
+        x: null,
+        y: null
+      };
+
       function resize() {
+
         const bounds = hero.getBoundingClientRect();
         const dpr = Math.min(devicePixelRatio || 1, 2);
-        w = bounds.width; h = bounds.height;
-        canvas.width = Math.round(w*dpr); canvas.height = Math.round(h*dpr);
-        ctx.setTransform(dpr,0,0,dpr,0,0);
-        dots = Array.from({length: Math.min(85, Math.max(32, Math.round(w/14)))}, () => ({
-          x: Math.random()*w, y: Math.random()*h,
-          vx: (Math.random()-.5)*.48, vy: (Math.random()-.5)*.48,
-          radius: .8+Math.random()*1.4
-        }));
+
+        w = bounds.width;
+        h = bounds.height;
+
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        dots = Array.from(
+          {
+            length: Math.min(
+              85,
+              Math.max(32, Math.round(w / 14))
+            )
+          },
+          () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            vx: (Math.random() - .5) * .48,
+            vy: (Math.random() - .5) * .48,
+            radius: .8 + Math.random() * 1.4
+          })
+        );
+
         if (reducedMotion) draw();
+
       }
+
       function draw() {
-        ctx.clearRect(0,0,w,h);
-        dots.forEach((a,i) => {
+
+        ctx.clearRect(0, 0, w, h);
+
+        dots.forEach((a, i) => {
+
           if (!reducedMotion) {
-            a.x += a.vx; a.y += a.vy;
-            if(a.x<0 || a.x>w) a.vx *= -1;
-            if(a.y<0 || a.y>h) a.vy *= -1;
-          }
-          for(let j=i+1;j<dots.length;j++) {
-            const b=dots[j], dist=Math.hypot(a.x-b.x,a.y-b.y);
-            if(dist<145) {
-              ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);
-              ctx.strokeStyle=`rgba(65,85,59,${(1-dist/145)*.27})`;
-              ctx.lineWidth=.8;ctx.stroke();
+
+            a.x += a.vx;
+            a.y += a.vy;
+
+            if (a.x < 0 || a.x > w) {
+              a.vx *= -1;
             }
-          }
-          if(mouse.x!==null) {
-            const dist=Math.hypot(a.x-mouse.x,a.y-mouse.y);
-            if(dist<125) {
-              ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(mouse.x,mouse.y);
-              ctx.strokeStyle=`rgba(140,165,44,${(1-dist/125)*.5})`;
-              ctx.lineWidth=1;ctx.stroke();
+
+            if (a.y < 0 || a.y > h) {
+              a.vy *= -1;
             }
+
           }
-          ctx.beginPath();ctx.arc(a.x,a.y,a.radius,0,Math.PI*2);
-          ctx.fillStyle=i%8===0?'rgba(142,170,42,.85)':'rgba(67,84,61,.57)';ctx.fill();
+
+          for (let j = i + 1; j < dots.length; j++) {
+
+            const b = dots[j];
+
+            const dist = Math.hypot(
+              a.x - b.x,
+              a.y - b.y
+            );
+
+            if (dist < 145) {
+
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+
+              ctx.strokeStyle =
+                `rgba(65,85,59,${(1-dist/145)*.27})`;
+
+              ctx.lineWidth = .8;
+              ctx.stroke();
+
+            }
+
+          }
+
+          if (mouse.x !== null) {
+
+            const dist = Math.hypot(
+              a.x - mouse.x,
+              a.y - mouse.y
+            );
+
+            if (dist < 125) {
+
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(mouse.x, mouse.y);
+
+              ctx.strokeStyle =
+                `rgba(140,165,44,${(1-dist/125)*.5})`;
+
+              ctx.lineWidth = 1;
+              ctx.stroke();
+
+            }
+
+          }
+
+          ctx.beginPath();
+
+          ctx.arc(
+            a.x,
+            a.y,
+            a.radius,
+            0,
+            Math.PI * 2
+          );
+
+          ctx.fillStyle = i % 8 === 0
+            ? 'rgba(142,170,42,.85)'
+            : 'rgba(67,84,61,.57)';
+
+          ctx.fill();
+
         });
-        if(!reducedMotion) raf=requestAnimationFrame(draw);
+
+        if (!reducedMotion) {
+          raf = requestAnimationFrame(draw);
+        }
+
       }
-      hero.addEventListener('pointermove',e=>{
-        const rect=hero.getBoundingClientRect();
-        mouse.x=e.clientX-rect.left;mouse.y=e.clientY-rect.top;
+
+      hero.addEventListener('pointermove', e => {
+
+        const rect = hero.getBoundingClientRect();
+
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+
       });
-      hero.addEventListener('pointerleave',()=>{mouse.x=null;mouse.y=null;});
-      window.addEventListener('resize',resize);
-      document.addEventListener('visibilitychange',()=>{
-        if(document.hidden) cancelAnimationFrame(raf);
-        else if(!reducedMotion) {cancelAnimationFrame(raf);draw();}
+
+      hero.addEventListener('pointerleave', () => {
+
+        mouse.x = null;
+        mouse.y = null;
+
       });
-      resize();if(!reducedMotion) draw();
+
+      window.addEventListener('resize', resize);
+
+      document.addEventListener('visibilitychange', () => {
+
+        if (document.hidden) {
+
+          cancelAnimationFrame(raf);
+
+        } else if (!reducedMotion) {
+
+          cancelAnimationFrame(raf);
+          draw();
+
+        }
+
+      });
+
+      resize();
+
+      if (!reducedMotion) draw();
+
     })();
+
+
+    // Mobile navigation.
 
     const menu = document.getElementById('menu');
     const nav = document.getElementById('nav');
-    menu.addEventListener('click', () => nav.classList.toggle('open'));
-    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
-    document.getElementById('year').textContent = new Date().getFullYear();
 
-    document.querySelectorAll('.filter').forEach(button => {
-      button.addEventListener('click', () => {
-        document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-        button.classList.add('active');
-        const filter = button.dataset.filter;
-        document.querySelectorAll('.project').forEach(card => {
-          card.hidden = filter !== 'all' && !card.dataset.category.split(/\s+/).includes(filter);
-        });
-      });
+    menu.addEventListener('click', () => {
+      nav.classList.toggle('open');
     });
 
+    nav.querySelectorAll('a').forEach(a => {
+
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+      });
+
+    });
+
+
+    // Automatically update the copyright year.
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
+
+    // Project filtering.
+
+    document.querySelectorAll('.filter').forEach(button => {
+
+      button.addEventListener('click', () => {
+
+        document.querySelectorAll('.filter').forEach(b => {
+          b.classList.remove('active');
+        });
+
+        button.classList.add('active');
+
+        const filter = button.dataset.filter;
+
+        document.querySelectorAll('.project').forEach(card => {
+
+          card.hidden =
+            filter !== 'all' &&
+            !card.dataset.category.split(/\s+/).includes(filter);
+
+        });
+
+      });
+
+    });
+
+
+    // Scroll reveal animations.
+
     const observer = new IntersectionObserver(entries => {
+
       entries.forEach(entry => {
+
         if (entry.isIntersecting) {
+
           entry.target.classList.add('visible');
           observer.unobserve(entry.target);
+
         }
+
       });
-    }, {threshold: 0.12});
-    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    }, {
+      threshold: 0.12
+    });
+
+    document.querySelectorAll('.reveal').forEach(el => {
+      observer.observe(el);
+    });
+
   </script>
+
 </body>
 </html>
